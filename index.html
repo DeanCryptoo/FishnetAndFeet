@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fishnetandfeets | Foot Creator Platform</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">F&amp;F</span>
+        <span>
+          <strong>Fishnetandfeets</strong>
+          <small>Foot creator platform demo</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <div class="header-panel" data-header-panel>
+        <nav class="main-nav">
+          <a href="discover.html">Discover</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="messages.html">Messages</a>
+          <a href="creator-onboarding.html">Become a creator</a>
+        </nav>
+        <div class="header-actions">
+          <span class="session-pill" data-session-pill>Prototype mode</span>
+          <a class="button button-ghost" href="login.html" data-login-link>Log in</a>
+          <button class="button button-ghost is-hidden" type="button" data-logout-button>Log out</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="home-toolbar">
+        <div>
+          <span class="eyebrow">Browse creators</span>
+          <h1>Browse foot creators, private pictures and paid videos.</h1>
+          <p>
+            Search profiles and jump straight into subscriptions, locked foot pictures or custom requests.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="login.html">Use demo login</a>
+          <a class="button button-ghost" href="creator-onboarding.html">Become a creator</a>
+        </div>
+      </section>
+
+      <section class="home-stats">
+        <article class="dashboard-metric">
+          <strong>4</strong>
+          <span>creators live</span>
+        </article>
+        <article class="dashboard-metric">
+          <strong>2s</strong>
+          <span>reel teaser before unlock</span>
+        </article>
+        <article class="dashboard-metric">
+          <strong>EUR 30</strong>
+          <span>core monthly tier</span>
+        </article>
+        <article class="dashboard-metric">
+          <strong>Custom</strong>
+          <span>requests handled in chat</span>
+        </article>
+      </section>
+
+      <section class="discover-toolbar home-discover-toolbar">
+        <div>
+          <span class="eyebrow">Find creators</span>
+          <h2>Discover from the homepage</h2>
+        </div>
+        <div class="toolbar-controls">
+          <label class="search-field">
+            <span>Search</span>
+            <input type="search" placeholder="Name or handle" data-discover-search>
+          </label>
+        </div>
+      </section>
+
+      <section class="home-grid-section">
+        <div class="creator-catalog creator-catalog-wide" data-discover-grid></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Prototype only. Manual payment confirmations, moderation tooling, legal compliance and real user
+        verification are intentionally mocked in this front-end build.
+      </p>
+      <span data-current-year></span>
+    </footer>
+  </div>
+
+  <div class="toast-stack" data-toast-stack></div>
+
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fishnetandfeets | Creator Onboarding</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="onboarding">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">F&amp;F</span>
+        <span>
+          <strong>Fishnetandfeets</strong>
+          <small>Foot creator platform demo</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <div class="header-panel" data-header-panel>
+        <nav class="main-nav">
+          <a href="discover.html">Discover</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="messages.html">Messages</a>
+          <a href="creator-onboarding.html" class="is-active">Become a creator</a>
+        </nav>
+        <div class="header-actions">
+          <span class="session-pill" data-session-pill>Prototype mode</span>
+          <a class="button button-ghost" href="login.html" data-login-link>Log in</a>
+          <button class="button button-ghost is-hidden" type="button" data-logout-button>Log out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="onboarding-layout">
+      <section class="onboarding-intro">
+        <span class="eyebrow">Creator intake</span>
+        <h1>Mock the full onboarding flow before you build the backend.</h1>
+        <p>
+          This page captures the fields you will need to validate later: creator identity,
+          pricing strategy, payout destination, moderation acceptance and sample foot-content portfolio links.
+        </p>
+        <div class="stack-card" data-application-status>
+          <strong>No local application yet.</strong>
+          <p>Submit the form to store a demo creator application in your browser.</p>
+        </div>
+      </section>
+
+      <section class="onboarding-card">
+        <form class="stack-form" data-creator-application-form>
+          <label>
+            <span>Display name</span>
+            <input type="text" name="displayName" placeholder="Studio or creator name" required>
+          </label>
+          <label>
+            <span>Monthly membership (EUR)</span>
+            <input type="number" min="10" step="5" name="membershipPrice" placeholder="30" required>
+          </label>
+          <label>
+            <span>Payout contact</span>
+            <input type="email" name="payoutContact" placeholder="team@example.com" required>
+          </label>
+          <label>
+            <span>Short bio</span>
+            <textarea name="bio" rows="4" placeholder="What kind of foot pictures or foot videos do members get every week?" required></textarea>
+          </label>
+          <label>
+            <span>Portfolio links</span>
+            <textarea name="portfolio" rows="4" placeholder="Paste social links, cloud folder or example pages." required></textarea>
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" name="moderationAccepted" required>
+            <span>I understand moderation, rights ownership and compliance still need real backend controls.</span>
+          </label>
+          <button class="button" type="submit">Save application</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Onboarding is stored locally only and does not submit to a server.</p>
+      <span data-current-year></span>
+    </footer>
+  </div>
+
+  <div class="toast-stack" data-toast-stack></div>
+
+  <script src="scripts/data.js" defer></script>
+  <script src="scripts/app.js" defer></script>
+</body>
+</html>
